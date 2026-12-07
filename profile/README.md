@@ -30,6 +30,7 @@ are Planned on the [roadmap](https://odal-node.io/roadmap/).
 |---|---|---|
 | [**dpp-core**](https://github.com/odal-node/dpp-core) | Apache-2.0 | Rust crates on [crates.io](https://crates.io/crates/dpp-domain): the passport data model, versioned JSON Schemas per product group, regulatory validation rules, Ed25519/JWS signing, W3C Verifiable Credentials, product identifiers and their digital links (GS1 Digital Link, identification link, DID), Asset Administration Shell export, and EU registry types. |
 | [**dpp-engine**](https://github.com/odal-node/dpp-engine) | BSL-1.1 | The node: an Axum HTTP API over PostgreSQL, `did:web` signing identity, a public resolver for each passport's digital link, a wasmtime sandbox for product group plugins, CSV/XLSX bulk import, and the `odal` CLI. |
+| [**dpp-interop**](https://github.com/odal-node/dpp-interop) | Apache-2.0 | Results of running `dpp-core` releases through test suites other people wrote and own, starting with the W3C VC-JOSE-COSE test suite. Each result is self-reported, reproducible from a pinned commit, and certifies nothing. |
 | [**dpp-web**](https://github.com/odal-node/dpp-web) | Apache-2.0 | The sites: [odal-node.io](https://odal-node.io) and [docs.odal-node.io](https://docs.odal-node.io). |
 
 ## How the pieces fit
