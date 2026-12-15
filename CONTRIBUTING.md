@@ -26,7 +26,7 @@ Use [Conventional Commits](https://www.conventionalcommits.org/) v1.0.0:
 <type>(<scope>): <subject>
 ```
 
-- **Types:** `feat`, `fix`, `docs`, `refactor`, `test`, `perf`, `chore`, `ci`, `build`, `style`, `revert`. In `dpp-core` and `dpp-engine`, CI rejects a pull request title with any other type.
+- **Types:** `feat`, `fix`, `docs`, `refactor`, `test`, `perf`, `chore`, `ci`, `build`, `style`, `revert`. In `dpp-core`, `dpp-engine` and `dpp-web`, CI rejects a pull request title with any other type. `dpp-interop` accepts a narrower set, listed in its [`scripts/pr-title.mjs`](https://github.com/odal-node/dpp-interop/blob/main/scripts/pr-title.mjs).
 - **Subject:** imperative mood, under 50 characters: "add fix", not "added fix".
 - **Breaking change:** `!` after the scope, for example `feat(domain)!: remove deprecated field`.
 - **Scope:** the functional area touched, never the repository's own name.
@@ -44,7 +44,7 @@ git commit -s -m "fix(resolver): reject a malformed Digital Link path"
 The sign-off certifies that you wrote the contribution, or have the right to submit
 it under the repository's licence.
 
-The licences differ between repositories. `dpp-core` and `dpp-web` are Apache-2.0.
+The licences differ between repositories. `dpp-core`, `dpp-interop` and `dpp-web` are Apache-2.0.
 `dpp-engine` is BSL-1.1: source-available, converting to Apache-2.0 four years after
 each release. Read the repository's `LICENSE` before you start.
 

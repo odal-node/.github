@@ -22,7 +22,7 @@ Rules for editing it:
   are not built, so a page that exists in the source tree can still be a 404.
 
 The profile's credits live in [CREDITS.md](CREDITS.md), which the profile links to.
-A project belongs there when it meets one of the three tests the file is organised by.
+A project belongs there when it meets one of the four tests the file is organised by.
 
 All documentation in the organization follows [DOCS-STYLE.md](DOCS-STYLE.md).
 
@@ -34,13 +34,17 @@ repository in the organization that does not have its own copy.
 
 | File | Applies to | Overridden in |
 |---|---|---|
-| `SECURITY.md` | dpp-web | dpp-core, dpp-engine |
-| `CONTRIBUTING.md` | dpp-web | dpp-core, dpp-engine |
-| `GOVERNANCE.md` | dpp-web | dpp-core, dpp-engine |
-| `CODE_OF_CONDUCT.md` | every repository | none |
+| `SECURITY.md` | dpp-web | dpp-core, dpp-engine, dpp-interop |
+| `CONTRIBUTING.md` | dpp-web, dpp-interop | dpp-core, dpp-engine |
+| `GOVERNANCE.md` | dpp-web, dpp-interop | dpp-core, dpp-engine |
+| `CODE_OF_CONDUCT.md` | every repository of ours | none |
 | `SUPPORT.md` | every repository | none |
-| `.github/ISSUE_TEMPLATE/config.yml` | dpp-web | dpp-core, dpp-engine |
-| `.github/pull_request_template.md` | no repository today | dpp-core, dpp-engine, dpp-web |
+| `.github/ISSUE_TEMPLATE/config.yml` | dpp-web | dpp-core, dpp-engine, dpp-interop |
+| `.github/pull_request_template.md` | no repository today | dpp-core, dpp-engine, dpp-interop, dpp-web |
+
+The two forks of W3C test-suite repositories carry upstream's own
+`CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`. They inherit `SECURITY.md`, `SUPPORT.md`
+and `GOVERNANCE.md` from here.
 
 Things that are easy to get wrong:
 
@@ -57,7 +61,12 @@ Things that are easy to get wrong:
   fork its own `CONTRIBUTING.md` that points upstream, and archive it once nothing
   depends on it. The `xml-sec` fork is archived: the engine uses the upstream crate,
   [structured-world/xml-sec](https://github.com/structured-world/xml-sec), from
-  crates.io.
+  crates.io. The forks of
+  [w3c/vc-jose-cose-test-suite](https://github.com/w3c/vc-jose-cose-test-suite) and
+  [w3c/vc-test-suite-implementations](https://github.com/w3c/vc-test-suite-implementations)
+  hold the branches of pull requests open in those repositories, and carry
+  upstream's `CONTRIBUTING.md`. Archive each once its pull request is merged or
+  closed.
 
 Default files are resolved on github.com when read. They are not copied into clones or
 downloads of the repositories that inherit them.
