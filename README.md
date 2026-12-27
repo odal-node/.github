@@ -22,7 +22,7 @@ Rules for editing it:
   are not built, so a page that exists in the source tree can still be a 404.
 
 The profile's credits live in [CREDITS.md](CREDITS.md), which the profile links to.
-A project belongs there when it meets one of the four tests the file is organised by.
+A project belongs there when it meets one of the five tests the file is organised by.
 
 All documentation in the organization follows [DOCS-STYLE.md](DOCS-STYLE.md).
 
