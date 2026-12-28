@@ -22,7 +22,10 @@ are Planned on the [roadmap](https://odal-node.io/roadmap/).
 > PostgreSQL on every change, but no operator runs a node against real product
 > data yet. APIs and schemas still change between minor versions. To try it against
 > your own product data, start a thread in
-> [Discussions](https://github.com/odal-node/dpp-engine/discussions).
+> [Discussions](https://github.com/orgs/odal-node/discussions).
+>
+> It is developed with AI coding assistants under one maintainer, and is not
+> independently audited: see [How this software is made](https://github.com/odal-node/.github/blob/main/HOW-ITS-MADE.md).
 
 ## Repositories
 
@@ -141,9 +144,8 @@ repository's **Report a vulnerability** button, never in a public issue. Policy:
 
 ## Questions and contributions
 
-Ask in Discussions on [dpp-core](https://github.com/odal-node/dpp-core/discussions) or
-[dpp-engine](https://github.com/odal-node/dpp-engine/discussions); public answers help
-the next person too. [SUPPORT.md](https://github.com/odal-node/.github/blob/main/SUPPORT.md)
+Ask in [Discussions](https://github.com/orgs/odal-node/discussions), one board for every
+repository; public answers help the next person too. [SUPPORT.md](https://github.com/odal-node/.github/blob/main/SUPPORT.md)
 lists where each kind of question goes, and
 [CONTRIBUTING.md](https://github.com/odal-node/.github/blob/main/CONTRIBUTING.md)
 covers commits and pull requests.

@@ -24,6 +24,9 @@ Rules for editing it:
 The profile's credits live in [CREDITS.md](CREDITS.md), which the profile links to.
 A project belongs there when it meets one of the five tests the file is organised by.
 
+How the software is made, AI assistants included, is stated once, in
+[HOW-ITS-MADE.md](HOW-ITS-MADE.md). Link there from a repository; do not restate it.
+
 All documentation in the organization follows [DOCS-STYLE.md](DOCS-STYLE.md).
 
 ## 2. Default community health files

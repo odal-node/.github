@@ -9,7 +9,7 @@ not how fast it will be answered.
 | You want to | Go to |
 |---|---|
 | Learn what the software does or how to use a crate | [docs.odal-node.io](https://docs.odal-node.io) |
-| Ask a question or discuss an approach | **Discussions** on [dpp-core](https://github.com/odal-node/dpp-core/discussions) or [dpp-engine](https://github.com/odal-node/dpp-engine/discussions) |
+| Ask a question or discuss an approach | [**Discussions**](https://github.com/orgs/odal-node/discussions), one board for every repository |
 | Report a bug | **Issues**, in the repository where the bug is |
 | Request a feature | **Issues**, in the repository it belongs to |
 | Report a security vulnerability | **security@odal-node.io**, never a public issue. See [SECURITY.md](SECURITY.md) |

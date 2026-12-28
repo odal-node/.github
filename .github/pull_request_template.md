@@ -24,7 +24,7 @@
 
 - [ ] The repository's full check suite passes locally, not only the unit tests
 - [ ] Tests cover the new behaviour, including the failure it prevents
-- [ ] Commits are signed off (`git commit -s`) and carry no AI attribution
+- [ ] Commits are signed off (`git commit -s`) and carry no tool trailers (see [How this software is made](https://github.com/odal-node/.github/blob/main/HOW-ITS-MADE.md))
 - [ ] No secrets, credentials, keystores or `.env` files in the diff
 - [ ] No real company name in a test fixture
 - [ ] No hard-coded version, date or deadline added to a document
