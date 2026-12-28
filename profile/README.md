@@ -130,8 +130,8 @@ Odal Node builds on other people's open-source work and is tested against it.
 projects and what each one does here: upstream maintainers who fixed what we
 reported, the reference implementations and test suites `dpp-core` is tested
 against in CI, the suites and validators run against the node and the library
-outside that CI, and the single-maintainer libraries in the signing and validation
-path.
+outside that CI, the single-maintainer libraries in the signing and validation path,
+and the authors of the schemas, models and test vectors we copy or read.
 
 ## Security
 
