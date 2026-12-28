@@ -5,10 +5,10 @@ own `GOVERNANCE.md`, which applies in those repositories.
 
 ## Who decides
 
-**Aleksandar Temelkov** is the sole maintainer and the sole organization owner. One
-person decides technical direction, what merges, what is released and what the
-licences are. There is no steering committee, technical board, vote or appeals
-process.
+**[@LKSNDRTMLKV](https://github.com/LKSNDRTMLKV)** is the sole maintainer and the sole
+organization owner. One person decides technical direction, what merges, what is
+released and what the licences are. There is no steering committee, technical board,
+vote or appeals process.
 
 ## What that means for contributors
 

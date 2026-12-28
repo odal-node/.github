@@ -30,7 +30,7 @@ Use [Conventional Commits](https://www.conventionalcommits.org/) v1.0.0:
 - **Subject:** imperative mood, under 50 characters: "add fix", not "added fix".
 - **Breaking change:** `!` after the scope, for example `feat(domain)!: remove deprecated field`.
 - **Scope:** the functional area touched, never the repository's own name.
-- **No AI attribution** and no `Co-Authored-By` trailer naming a tool.
+- **No tool trailers:** leave out `Co-Authored-By` and `Generated-By` lines that name a tool. AI use is normal here and [stated once](HOW-ITS-MADE.md), which keeps the history readable.
 
 ### Sign-off
 
